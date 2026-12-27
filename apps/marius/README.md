@@ -1,6 +1,6 @@
 # Marius
 
-Marius is a native Jupyter notebook editor for macOS, Windows and Linux. Open a local `.ipynb` file to read the Markdown, inspect saved figures and tables, or edit cells. You can save your changes without installing Python or starting a Jupyter server.
+Marius is a native Jupyter notebook editor for macOS. Open a local `.ipynb` file to read the Markdown, inspect saved figures and tables, or edit cells. You can save your changes without installing Python or starting a Jupyter server.
 
 ![Bike rentals notebook with a chart and a summary table comparing rental patterns across three neighborhoods](preview0.png)
 

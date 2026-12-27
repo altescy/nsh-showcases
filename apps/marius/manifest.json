@@ -5,9 +5,7 @@
   "description": "A native Jupyter notebook editor. Open and edit .ipynb files without Python or a Jupyter server. Run cells with a local or remote kernel, explore tables, and interact with charts and widgets.",
   "category": "dev",
   "platforms": [
-    "macOS",
-    "Windows",
-    "Linux"
+    "macOS"
   ],
   "website": null,
   "source": "https://github.com/altescy/marius",
