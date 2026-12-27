@@ -1,0 +1,20 @@
+{
+  "id": "marius",
+  "name": "Marius",
+  "author": "altescy",
+  "description": "A native Jupyter notebook editor. Open and edit .ipynb files without Python or a Jupyter server. Run cells with a local or remote kernel, explore tables, and interact with charts and widgets.",
+  "category": "dev",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "website": null,
+  "source": "https://github.com/altescy/marius",
+  "publishedAt": "2026-12-26T23:53:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png",
+    "preview2.png"
+  ]
+}
